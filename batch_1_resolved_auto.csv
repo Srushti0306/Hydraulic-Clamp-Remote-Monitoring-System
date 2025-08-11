@@ -1,0 +1,11 @@
+Pressure,Vibration,Temperature,Volume_Flow,Fault_Type,Action_Description
+156.26419,0.54695815,36.090225,7.769287,Volume Flow Issue,Examine and optimize the volume flow system.
+155.95438,0.5473618,36.3458,7.6855164,Optimal,No specific action required. The system is operating optimally.
+148.25833,0.5451053,36.147255,7.6780577,Optimal,No specific action required. The system is operating optimally.
+153.59538,0.54066503,36.252735,7.5376863,Optimal,No specific action required. The system is operating optimally.
+187.83806,0.74640685,54.03485,1.2240881,Pressure Issue,Check and adjust the pressure settings.
+154.15363,0.58587545,44.526363,7.3978715,Temperature Issue,Investigate and correct the temperature irregularities.
+148.55504,0.54356945,35.965054,7.6769657,Optimal,No specific action required. The system is operating optimally.
+189.69666,0.6143853,36.783047,1.042553,Pressure Issue,Check and adjust the pressure settings.
+151.42618,0.5891419,47.25997,7.285869,Temperature Issue,Investigate and correct the temperature irregularities.
+143.49509,0.6179239,54.693943,7.209853,Vibration Issue,Inspect and address any issues causing excessive vibration.
